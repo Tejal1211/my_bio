@@ -102,7 +102,7 @@ export function Projects() {
                       </a>
                     </Button>
                   ) : (
-                    <span className="text-sm text-muted-foreground">Repository link to be added</span>
+                    <span className="text-sm text-muted-foreground"></span>
                   )}
                 </div>
               </div>
