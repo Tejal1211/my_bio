@@ -15,6 +15,7 @@ export function ResumeButton({
   className?: string | undefined;
   label?: string;
 }) {
+  return null;
   if (!profile.resumeUrl) {
     return (
       <Button
