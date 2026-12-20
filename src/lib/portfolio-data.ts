@@ -37,8 +37,8 @@ export const navItems = [
 ] as const;
 
 export const heroFacts = [
-  { value: "8.00", label: "CGPA · B.E. Information Technology" },
-  { value: "3", label: "Featured projects" },
+  { value: "8.9", label: "CGPA · B.E. Information Technology" },
+  { value: "35", label: "Featured projects" },
   { value: "200+", label: "Students engaged as ambassador" },
   { value: "2nd", label: "Prize · National hackathon 2026" },
 ] as const;
@@ -54,21 +54,21 @@ export const drivers = [
 export const education = [
   {
     title: "B.E. Information Technology",
-    school: "Vasantdada Patil Pratishthan's College of Engineering & Visual Arts",
+    school: "",
     period: "2023–2027",
-    result: "CGPA: 8.00",
+    result: "",
   },
   {
     title: "Class XII",
     school: "TM Hinduja National Sarvodaya High School and Junior College",
     period: "2023",
-    result: "70.67%",
+    result: "82%",
   },
   {
     title: "Class X",
     school: "Loreto Convent School, Mumbai",
     period: "2021",
-    result: "87.40%",
+    result: "91%",
   },
 ] as const;
 
